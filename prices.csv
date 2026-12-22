@@ -1,0 +1,16 @@
+category,service,unit,low_usd,high_usd,minimum_usd,source
+Estimating,Single trade,project,150,250,,https://designestimation.com/contractors-pricing/
+Estimating,Multi-trade or GC,project,400,600,,https://designestimation.com/contractors-pricing/
+Estimating,Full project,project,1000,1500,,https://designestimation.com/contractors-pricing/
+Drafting,PDF to CAD conversion,sheet,45,,,https://designestimation.com/cad-shop-bim-pricing/
+Drafting,CAD drafting,sheet,99,,,https://designestimation.com/cad-shop-bim-pricing/
+Drafting,As-built drawings residential,sq ft,0.40,1.25,399,https://designestimation.com/cad-shop-bim-pricing/
+Drafting,As-built drawings commercial,sq ft,0.50,1.75,1499,https://designestimation.com/cad-shop-bim-pricing/
+Drafting,Permit drawings residential,sq ft,0.60,1.50,699,https://designestimation.com/cad-shop-bim-pricing/
+Drafting,Permit drawings commercial,sq ft,0.90,2.75,1999,https://designestimation.com/cad-shop-bim-pricing/
+BIM,Revit or BIM model LOD 200-350,sq ft,0.25,,,https://designestimation.com/cad-shop-bim-pricing/
+BIM,PDF to BIM,sq ft,0.20,,,https://designestimation.com/cad-shop-bim-pricing/
+Xactimate,Water damage,project,149,249,,https://designestimation.com/xactimate-estimating-pricing/
+Xactimate,Roofing and storm,project,179,299,,https://designestimation.com/xactimate-estimating-pricing/
+Xactimate,Fire and smoke,project,249,399,,https://designestimation.com/xactimate-estimating-pricing/
+Xactimate,Interior reconstruction,project,299,599,,https://designestimation.com/xactimate-estimating-pricing/

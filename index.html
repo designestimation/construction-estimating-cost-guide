@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Construction Estimating & CAD Drafting Cost Calculator</title>
+<meta name="description" content="Budget for construction estimates, CAD drafting, as-built drawings, BIM models and Xactimate estimates with a free calculator and price tables.">
+<style>
+:root{--y:#FFC326;--k:#0A0802}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 "Inter Tight",Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--k);background:#fff}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:var(--k);color:#fff;padding:56px 0 64px}
+h1{font-size:clamp(30px,5.4vw,50px);line-height:1.1;letter-spacing:-.02em;margin:0 0 16px;max-width:17em}
+header p{margin:0;max-width:38em}
+h2{font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:56px 0 12px}
+a{color:var(--k);text-decoration-color:var(--y);text-decoration-thickness:3px;text-underline-offset:4px}
+a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.calc{border:2px solid var(--k);background:#fff;padding:24px;margin-top:-32px;display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.calc h2{grid-column:1/-1;margin:0}
+label{display:block;font-weight:700;margin-bottom:6px}
+select,input{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--k);border-radius:0;background:#fff;color:var(--k)}
+output{grid-column:1/-1;background:var(--y);padding:18px 20px;display:block}
+output b{display:block;font-size:32px;line-height:1.2;font-variant-numeric:tabular-nums}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th{background:var(--k);color:var(--y);text-align:left;padding:12px 14px}
+td{padding:11px 14px;border-bottom:1px solid #0A080226}
+td:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+footer{background:var(--k);color:#fff;margin-top:64px;padding:32px 0}
+footer a{color:#fff}
+@media(max-width:640px){.calc{grid-template-columns:1fr;padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>What construction estimates and CAD drawings cost</h1>
+<p>Use this calculator to set a budget before you send plans out for a quote. It covers takeoffs and estimates, drafting, as-built drawings, BIM models and Xactimate claims.</p>
+</div></header>
+<main class="w">
+<form class="calc" onsubmit="return false">
+<h2>Budget calculator</h2>
+<div><label for="s">Service</label><select id="s"></select></div>
+<div id="qw"><label for="q" id="ql">Quantity</label><input id="q" type="number" min="1" step="1" inputmode="numeric"></div>
+<output id="o" for="s q" aria-live="polite"></output>
+</form>
+
+<h2>Construction estimating</h2>
+<p>Estimates are usually priced per project. The number of trades and the level of detail move the price most.</p>
+<div class="t"><table><thead><tr><th>Scope</th><th>What it covers</th><th>Price per project</th></tr></thead><tbody>
+<tr><td>Single trade</td><td>One trade taken off and priced, such as concrete or electrical</td><td>$150 to $250</td></tr>
+<tr><td>Multi-trade or GC</td><td>Several trades organized by CSI division</td><td>$400 to $600</td></tr>
+<tr><td>Full project</td><td>Large or complex work with general conditions, markups and alternates</td><td>$1,000 to $1,500</td></tr>
+</tbody></table></div>
+<p>Monthly options are listed on the <a href="https://designestimation.com/contractors-pricing/">estimating prices for contractors</a> page. For what goes into the work itself, see <a href="https://designestimation.com/general-contractor-services/">general contractor estimating</a>.</p>
+
+<h2>CAD, as-built and BIM</h2>
+<p>Drafting is priced by the sheet, and larger drawing sets and models by the square foot.</p>
+<div class="t"><table><thead><tr><th>Service</th><th>Starts at</th><th>Rate</th></tr></thead><tbody>
+<tr><td>PDF to CAD conversion</td><td>$45 per sheet</td><td>$0.15 to $0.35 / sq ft</td></tr>
+<tr><td>CAD drafting</td><td>$99 per sheet</td><td>$0.20 to $0.45 / sq ft</td></tr>
+<tr><td>As-built drawings, residential</td><td>$399</td><td>$0.40 to $1.25 / sq ft</td></tr>
+<tr><td>As-built drawings, commercial</td><td>$1,499</td><td>$0.50 to $1.75 / sq ft</td></tr>
+<tr><td>Permit drawings, residential</td><td>$699</td><td>$0.60 to $1.50 / sq ft</td></tr>
+<tr><td>Permit drawings, commercial</td><td>$1,999</td><td>$0.90 to $2.75 / sq ft</td></tr>
+<tr><td>Revit or BIM model, LOD 200 to 350</td><td>By area</td><td>From $0.25 / sq ft</td></tr>
+</tbody></table></div>
+<p>Sheet prices and worked examples are on the <a href="https://designestimation.com/cad-shop-bim-pricing/">CAD, shop drawing and BIM pricing</a> page. Shop drawings are quoted per package.</p>
+
+<h2>Xactimate estimates</h2>
+<div class="t"><table><thead><tr><th>Claim type</th><th>Typical losses</th><th>Price per project</th></tr></thead><tbody>
+<tr><td>Water damage</td><td>Burst pipes, leaks, flooded rooms</td><td>$149 to $249</td></tr>
+<tr><td>Roofing and storm</td><td>Hail, wind and storm claims</td><td>$179 to $299</td></tr>
+<tr><td>Fire and smoke</td><td>Tear-out, cleaning and rebuild</td><td>$249 to $399</td></tr>
+<tr><td>Interior reconstruction</td><td>Rebuild after mitigation</td><td>$299 to $599</td></tr>
+</tbody></table></div>
+<p>Supplements and large-loss work are covered under <a href="https://designestimation.com/xactimate-estimating-pricing/">Xactimate estimating pricing</a>.</p>
+
+<h2>How to keep the price down</h2>
+<ul>
+<li>Send vector PDFs or DWG files instead of scans.</li>
+<li>Include overall dimensions, ceiling heights and every addendum.</li>
+<li>List the trades you need, and the ones you don't.</li>
+<li>Give the bid date up front so delivery can be confirmed with the quote.</li>
+</ul>
+
+<h2>Where these numbers come from</h2>
+<p>Design Estimation publishes this guide, and the prices are its own published starting prices in US dollars, checked December 23, 2026. Other firms price differently. Check the current <a href="https://designestimation.com/pricing/">construction estimating and drafting pricing</a> before you budget, because the written quote replaces anything shown here.</p>
+</main>
+<footer><div class="w">Published by <a href="https://designestimation.com/">Design Estimation</a>, a construction estimating and CAD drafting firm in Austin, Texas. The price data is in <a href="prices.csv">prices.csv</a>.</div></footer>
+<script>
+const S=[
+["Estimate: single trade","flat",150,250],["Estimate: multi-trade or GC","flat",400,600],["Estimate: full project","flat",1000,1500],
+["PDF to CAD conversion","sheet",45],["CAD drafting","sheet",99],
+["As-built drawings, residential","sqft",.4,1.25,399],["As-built drawings, commercial","sqft",.5,1.75,1499],
+["Permit drawings, residential","sqft",.6,1.5,699],["Permit drawings, commercial","sqft",.9,2.75,1999],
+["Revit or BIM model","from",.25],["PDF to BIM model","from",.2],
+["Xactimate: water damage","flat",149,249],["Xactimate: roofing and storm","flat",179,299],["Xactimate: fire and smoke","flat",249,399],["Xactimate: interior reconstruction","flat",299,599]];
+const $=i=>document.getElementById(i),m=n=>"$"+Math.round(n).toLocaleString("en-US");
+const unit={flat:"Projects",sheet:"Sheets",sqft:"Square feet",from:"Square feet"},def={flat:1,sheet:10,sqft:3000,from:20000};
+S.forEach((x,i)=>$("s").add(new Option(x[0],i)));
+function show(reset){const x=S[$("s").value],t=x[1];$("ql").textContent=unit[t];if(reset)$("q").value=def[t];
+const q=+$("q").value;if(!(q>0)){$("o").innerHTML="Enter a quantity above zero.";return}
+let a,n;
+if(t=="flat"){a=m(x[2]*q)+" to "+m(x[3]*q);n="Priced per project, for standard scope."}
+else if(t=="sheet"){a="From "+m(x[2]*q);n="Starting price for clean source files. Scans and sketches cost more."}
+else if(t=="from"){a="From "+m(x[2]*q);n="Starting rate. Higher detail or full MEP systems raise the price."}
+else{const lo=Math.max(x[4],x[2]*q),hi=x[3]*q;a=hi>lo?m(lo)+" to "+m(hi):"From "+m(lo);n="Minimum "+m(x[4])+". Complete field measurements keep it near the low end."}
+$("o").innerHTML="<b>"+a+"</b>"+n}
+$("s").onchange=()=>show(1);$("q").oninput=()=>show(0);show(1);
+</script>
+</body>
+</html>
